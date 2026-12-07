@@ -1,0 +1,8 @@
+Scenario: paid daily sales; target = sum(amount_cents) per calendar day
+Training: 2024-01-01 to 2024-09-29
+Temporal holdout: 2024-09-30 to 2024-12-30
+Holdout fraction: 25%
+Naive MAE: 588062.01 cents
+Seasonal Naive MAE: 544671.92 cents
+Random split: not used
+Test rows: 92

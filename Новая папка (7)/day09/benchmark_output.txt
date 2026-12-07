@@ -1,0 +1,9 @@
+SQLite version: 3.50.4
+Measurements per query and phase: 5 (after one warm-up)
+Results are fetched fully and checked for equality before/after indexing.
+
+customer_status: median before=6.338700 ms; after=0.107500 ms; speedup=58.96x
+date_region: median before=10.160800 ms; after=3.778800 ms; speedup=2.69x
+
+CSV results: C:\Users\Student-12\Desktop\Новая папка (7)\day09\benchmark_results.csv
+EXPLAIN plans: C:\Users\Student-12\Desktop\Новая папка (7)\day09\explain_plans.txt
